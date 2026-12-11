@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automated evaluation harness for LLMs · Maharshi Bandari</title>
+<meta name="description" content="A harness for scoring LLM answers on four metrics, with retries, per-case cost accounting, and run-to-run comparison behind a regression gate.">
+<meta name="author" content="Srimaharshi Bandari">
+<meta name="theme-color" content="#05060a">
+<meta name="site-base" content="">
+<link rel="canonical" href="https://maharshibandari.github.io/work/llm-evaluation-harness/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srimaharshi Bandari">
+<meta property="og:title" content="Automated evaluation harness for LLMs · Maharshi Bandari">
+<meta property="og:description" content="A harness for scoring LLM answers on four metrics, with retries, per-case cost accounting, and run-to-run comparison behind a regression gate.">
+<meta property="og:url" content="https://maharshibandari.github.io/work/llm-evaluation-harness/">
+<meta property="og:image" content="https://maharshibandari.github.io/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Automated evaluation harness for LLMs · Maharshi Bandari">
+<meta name="twitter:description" content="A harness for scoring LLM answers on four metrics, with retries, per-case cost accounting, and run-to-run comparison behind a regression gate.">
+<meta name="twitter:image" content="https://maharshibandari.github.io/assets/og.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305060a'/%3E%3Cpath d='M9 22V10h4.2l3.1 6.2 3.1-6.2H24v12h-3.4v-6.6L17.5 22h-1.6l-3.1-6.6V22z' fill='%2335e6ff'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Automated evaluation harness for LLMs","description":"A harness for scoring LLM answers on four metrics, with retries, per-case cost accounting, and run-to-run comparison behind a regression gate.","url":"https://maharshibandari.github.io/work/llm-evaluation-harness/","creator":{"@type":"Person","name":"Srimaharshi Bandari"},"codeRepository":"https://github.com/maharshibandari/llm-evaluation-harness"}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<header class="site-header" id="siteHeader">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Srimaharshi Bandari home">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <span class="brand-text">Srimaharshi Bandari</span>
+    </a>
+    <nav class="nav" aria-label="Primary"><a href="/#home" class="nav-link" data-nav="home">Home</a><a href="/#about" class="nav-link" data-nav="about">About</a><a href="/#journey" class="nav-link" data-nav="journey">Journey</a><a href="/#expertise" class="nav-link" data-nav="expertise">Expertise</a><a href="/#projects" class="nav-link" data-nav="projects">Projects</a><a href="/#products" class="nav-link" data-nav="products">Products</a><a href="/#mindset" class="nav-link" data-nav="mindset">Mindset</a><a href="/#lab" class="nav-link" data-nav="lab">AI Lab</a><a href="/#contact" class="nav-link" data-nav="contact">Contact</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn cmd-btn" id="cmdOpen" type="button" aria-label="Open command palette">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <kbd>⌘K</kbd>
+      </button>
+      <a class="btn btn-ghost header-resume" href="/recruiter/">Resume</a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="Mobile">
+      <a href="/#home">Home</a><a href="/#about">About</a><a href="/#journey">Journey</a><a href="/#expertise">Expertise</a><a href="/#projects">Projects</a><a href="/#products">Products</a><a href="/#mindset">Mindset</a><a href="/#lab">AI Lab</a><a href="/#contact">Contact</a>
+      <a href="/recruiter/">Recruiter view</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="cs">
+  <div class="shell">
+    <a class="back" href="/#projects"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>All projects</a>
+    <header class="cs-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Initiative 03</p>
+      <div class="cs-title-row">
+        <h1>Automated evaluation harness for LLMs</h1>
+        <span class="status status-completed"><i aria-hidden="true"></i>Completed</span>
+      </div>
+      <p class="cs-tagline">An evaluation that fails the build when a metric regresses.</p>
+      <p class="status-note">Standard library only, 187 tests, CI on three Python versions.</p>
+      <ul class="cs-metrics"><li><span class="mono">4</span><p>metrics</p><small>Exact match, token F1, TF-IDF cosine, rubric</small></li><li><span class="mono">4.09s</span><p>for a 40-case run</p><small>No API key, no install step</small></li><li><span class="mono">187</span><p>tests</p><small>Python 3.10, 3.11 and 3.12, then a real run</small></li></ul>
+      <div class="cs-actions">
+        <a class="btn btn-primary" href="https://github.com/maharshibandari/llm-evaluation-harness" target="_blank" rel="noopener">Repository</a>
+        
+      </div>
+    </header>
+    <div class="cs-body">
+      <section class="cs-block"><h2>Problem</h2><p>Most prompt changes are judged by eye. That works until two changes land in a week and nobody can say which one made the answers worse.</p></section>
+      <section class="cs-block"><h2>Solution</h2><p>Run a dataset, score it with four metrics, write a report, and diff two runs case by case. A regression gate turns the comparison into a non-zero exit in CI, so a worse prompt cannot merge quietly.</p></section>
+      <section class="cs-block"><h2>Architecture</h2><ol class="arch-list"><li><span class="mono">Providers</span><p>Pluggable: deterministic offline mock, or any OpenAI-compatible endpoint.</p></li><li><span class="mono">Runner</span><p>Per-case execution with retries, backoff, timeouts and error accounting.</p></li><li><span class="mono">Metrics</span><p>Exact match, token F1, TF-IDF cosine, rubric.</p></li><li><span class="mono">Report</span><p>Markdown summary, per-case CSV, machine-readable results.</p></li><li><span class="mono">Compare</span><p>Case-by-case diff with a --fail-on-regression gate.</p></li></ol></section>
+      <section class="cs-block"><h2>Technology</h2><ul class="tags large"><li>Python 3.10+</li><li>standard library only</li><li>GitHub Actions</li></ul></section>
+      <section class="cs-block"><h2>Engineering approach</h2><ul><li>Shipped a deterministic mock provider so a clean checkout produces real artifacts with no key and no network.</li><li>Made every case report tokens in and out, retries, latency and cost, because that is the part most evaluation scripts skip.</li><li>Built the comparison before the gate, so the gate has something true to compare.</li><li>Kept the whole thing dependency-free so it can run anywhere a Python interpreter exists.</li></ul></section>
+      <section class="cs-block"><h2>Technical challenges</h2><ul><li>Simulating a provider honestly: the mock is clearly labelled as not a model, with made-up prices and estimated tokens.</li><li>Rubric scoring without a model: a rule-based rubric that is reproducible but blunt, and says so.</li><li>Making a regression gate that does not fire on noise.</li></ul></section>
+      <section class="cs-block"><h2>What I learned</h2><ul><li>Evaluation is an engineering discipline, not a spreadsheet.</li><li>Cost per case belongs next to quality per case.</li><li>A gate is only useful if its failure message tells you which case moved.</li></ul></section>
+      <section class="cs-block"><h2>Where it applies</h2><ul><li>Prompt and model changes in any product with an LLM inside it.</li><li>Regression testing for retrieval-augmented answers.</li><li>A starting point for a team that has no evaluation practice yet.</li></ul></section>
+      <section class="cs-block"><h2>Future improvements</h2><ul><li>A model-graded rubric alongside the rule-based one.</li><li>Confidence intervals on the run-to-run delta.</li><li>A GitHub Action that posts the comparison on the pull request.</li></ul></section>
+    </div>
+    <nav class="cs-nav">
+      <a href="/work/rag-knowledge-base/"><span class="mono">Previous</span>RAG knowledge base for EV and hardware infrastructure</a>
+      <a class="next" href="/work/legacy-integration-hub/"><span class="mono">Next</span>Legacy system integration hub</a>
+    </nav>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <div>
+        <p class="footer-name">Srimaharshi Bandari</p>
+        <p class="footer-brandline">The Curious Builder. Think. Experiment. Build. Improve.</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/#home">Home</a><a href="/#about">About</a><a href="/#journey">Journey</a><a href="/#expertise">Expertise</a><a href="/#projects">Projects</a><a href="/#products">Products</a><a href="/#mindset">Mindset</a><a href="/#lab">AI Lab</a><a href="/#contact">Contact</a>
+      <a href="/recruiter/">Recruiter view</a>
+    </nav>
+    <div class="footer-links">
+      <a href="https://github.com/maharshibandari" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/maharshi-bandari/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://wellfound.com/srimahrshi-bandari" target="_blank" rel="noopener">Wellfound</a>
+      <a href="mailto:maharshibandari979@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <p>Always learning. Always exploring. Always building.</p>
+    <p class="mono">© <span id="year">2026</span> Srimaharshi Bandari</p>
+  </div>
+</footer>
+<div class="palette" id="palette" hidden>
+  <div class="palette-panel" role="dialog" aria-modal="true" aria-label="Command palette">
+    <input id="paletteInput" type="text" placeholder="Jump to a section, open a project, switch theme…" autocomplete="off" spellcheck="false">
+    <ul id="paletteList" class="palette-list" role="listbox" aria-label="Results"></ul>
+    <p class="palette-hint mono">↑ ↓ to move · ↵ to open · esc to close</p>
+  </div>
+</div>
+<script src="/assets/app.js" defer></script></body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hybrid ML + LLM predictive maintenance engine · Maharshi Bandari</title>
+<meta name="description" content="Predictive maintenance on the UCI AI4I 2020 sensor dataset: physics-aware features, a gradient-boosting failure model, per-failure-mode heads, and a FastAPI service that returns a maintenance brief a human can act on.">
+<meta name="author" content="Srimaharshi Bandari">
+<meta name="theme-color" content="#05060a">
+<meta name="site-base" content="">
+<link rel="canonical" href="https://maharshibandari.github.io/work/predictive-maintenance/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srimaharshi Bandari">
+<meta property="og:title" content="Hybrid ML + LLM predictive maintenance engine · Maharshi Bandari">
+<meta property="og:description" content="Predictive maintenance on the UCI AI4I 2020 sensor dataset: physics-aware features, a gradient-boosting failure model, per-failure-mode heads, and a FastAPI service that returns a maintenance brief a human can act on.">
+<meta property="og:url" content="https://maharshibandari.github.io/work/predictive-maintenance/">
+<meta property="og:image" content="https://maharshibandari.github.io/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hybrid ML + LLM predictive maintenance engine · Maharshi Bandari">
+<meta name="twitter:description" content="Predictive maintenance on the UCI AI4I 2020 sensor dataset: physics-aware features, a gradient-boosting failure model, per-failure-mode heads, and a FastAPI service that returns a maintenance brief a human can act on.">
+<meta name="twitter:image" content="https://maharshibandari.github.io/assets/og.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305060a'/%3E%3Cpath d='M9 22V10h4.2l3.1 6.2 3.1-6.2H24v12h-3.4v-6.6L17.5 22h-1.6l-3.1-6.6V22z' fill='%2335e6ff'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Hybrid ML + LLM predictive maintenance engine","description":"Predictive maintenance on the UCI AI4I 2020 sensor dataset: physics-aware features, a gradient-boosting failure model, per-failure-mode heads, and a FastAPI service that returns a maintenance brief a human can act on.","url":"https://maharshibandari.github.io/work/predictive-maintenance/","creator":{"@type":"Person","name":"Srimaharshi Bandari"},"codeRepository":"https://github.com/maharshibandari/hybrid-ml-llm-predictive-maintenance"}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<header class="site-header" id="siteHeader">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Srimaharshi Bandari home">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <span class="brand-text">Srimaharshi Bandari</span>
+    </a>
+    <nav class="nav" aria-label="Primary"><a href="/#home" class="nav-link" data-nav="home">Home</a><a href="/#about" class="nav-link" data-nav="about">About</a><a href="/#journey" class="nav-link" data-nav="journey">Journey</a><a href="/#expertise" class="nav-link" data-nav="expertise">Expertise</a><a href="/#projects" class="nav-link" data-nav="projects">Projects</a><a href="/#products" class="nav-link" data-nav="products">Products</a><a href="/#mindset" class="nav-link" data-nav="mindset">Mindset</a><a href="/#lab" class="nav-link" data-nav="lab">AI Lab</a><a href="/#contact" class="nav-link" data-nav="contact">Contact</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn cmd-btn" id="cmdOpen" type="button" aria-label="Open command palette">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <kbd>⌘K</kbd>
+      </button>
+      <a class="btn btn-ghost header-resume" href="/recruiter/">Resume</a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="Mobile">
+      <a href="/#home">Home</a><a href="/#about">About</a><a href="/#journey">Journey</a><a href="/#expertise">Expertise</a><a href="/#projects">Projects</a><a href="/#products">Products</a><a href="/#mindset">Mindset</a><a href="/#lab">AI Lab</a><a href="/#contact">Contact</a>
+      <a href="/recruiter/">Recruiter view</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="cs">
+  <div class="shell">
+    <a class="back" href="/#projects"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>All projects</a>
+    <header class="cs-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Initiative 01</p>
+      <div class="cs-title-row">
+        <h1>Hybrid ML + LLM predictive maintenance engine</h1>
+        <span class="status status-completed"><i aria-hidden="true"></i>Completed</span>
+      </div>
+      <p class="cs-tagline">A failure model whose alarm threshold is a cost decision, not a default.</p>
+      <p class="status-note">Code, tests and CI are public. The headline number is honest about what the dataset can support.</p>
+      <ul class="cs-metrics"><li><span class="mono">0.891</span><p>PR-AUC, 5-fold CV</p><small>Against a 0.423 logistic baseline</small></li><li><span class="mono">0.801</span><p>PR-AUC, holdout</p><small>Time-ordered, last 30% of the run</small></li><li><span class="mono">76</span><p>tests</p><small>CI runs them, then a reduced end-to-end pipeline</small></li></ul>
+      <div class="cs-actions">
+        <a class="btn btn-primary" href="https://github.com/maharshibandari/hybrid-ml-llm-predictive-maintenance" target="_blank" rel="noopener">Repository</a>
+        
+      </div>
+    </header>
+    <div class="cs-body">
+      <section class="cs-block"><h2>Problem</h2><p>Most failure-prediction demos stop at a probability. In a plant, a probability becomes an instruction to inspect a machine, and that instruction has a cost on both sides: a missed failure and a wasted inspection are not equally expensive.</p></section>
+      <section class="cs-block"><h2>Solution</h2><p>Fit the decision threshold to a stated cost ratio instead of assuming 0.5, report the sensitivity across ratios, and hand the result to an LLM only after the numbers are fixed. The brief is generated from measured fields, so the language cannot drift away from the model output.</p></section>
+      <section class="cs-block"><h2>Architecture</h2><ol class="arch-list"><li><span class="mono">Ingest</span><p>Download the dataset, verify SHA-256, load 10,000 rows.</p></li><li><span class="mono">Features</span><p>Physics-informed features: power, wear x torque, temperature gap.</p></li><li><span class="mono">Model</span><p>Gradient boosting, 5-fold stratified CV, per-failure-mode heads.</p></li><li><span class="mono">Threshold</span><p>Fitted out-of-fold against a cost ratio, with a sensitivity sweep.</p></li><li><span class="mono">Service</span><p>FastAPI endpoint returns a maintenance brief, template or LLM-rendered.</p></li></ol></section>
+      <section class="cs-block"><h2>Technology</h2><ul class="tags large"><li>Python 3.10+</li><li>scikit-learn</li><li>pandas</li><li>FastAPI</li><li>pytest</li><li>GitHub Actions</li></ul></section>
+      <section class="cs-block"><h2>Engineering approach</h2><ul><li>Built the pipeline end to end before tuning anything, so every later number came from the same path.</li><li>Fitted the operating point out-of-fold and swept the cost ratio from 1:1 to 50:1, so the choice is visible rather than buried.</li><li>Trained one classifier per failure mode to show where the aggregate score hides structure.</li><li>Wrote the brief so a template renders it by default and a model can render it instead, behind the same interface.</li></ul></section>
+      <section class="cs-block"><h2>Technical challenges</h2><ul><li>The labels are generated by threshold rules over the same sensor columns the model sees, so a high score mostly measures recovery of the labelling function. Saying that plainly in the README was harder than getting the score.</li><li>The failure rate is not stationary across the file, which makes cross-validation optimistic against a time-ordered holdout.</li><li>Per-mode recall splits the picture: heat, power and overstrain failures are near 1.0, tool wear is 0.217 and random failure 0.053.</li></ul></section>
+      <section class="cs-block"><h2>What I learned</h2><ul><li>A model's operating point is a business decision and belongs in the report, not in a constant.</li><li>An unsupervised baseline that fails is a result worth publishing: isolation forest reached 0.103 PR-AUC here.</li><li>Writing down what a number does not prove is part of finishing the work.</li></ul></section>
+      <section class="cs-block"><h2>Where it applies</h2><ul><li>Maintenance planning where inspection capacity is limited.</li><li>Any setting where false alarms and missed failures carry different costs.</li><li>A template for turning a model output into a human-readable action.</li></ul></section>
+      <section class="cs-block"><h2>Future improvements</h2><ul><li>Calibrate the probabilities rather than only ranking with them.</li><li>Test on a real, non-synthetic maintenance log.</li><li>Add drift monitoring once the pipeline runs on a live feed.</li></ul></section>
+    </div>
+    <nav class="cs-nav">
+      <span></span>
+      <a class="next" href="/work/rag-knowledge-base/"><span class="mono">Next</span>RAG knowledge base for EV and hardware infrastructure</a>
+    </nav>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <div>
+        <p class="footer-name">Srimaharshi Bandari</p>
+        <p class="footer-brandline">The Curious Builder. Think. Experiment. Build. Improve.</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/#home">Home</a><a href="/#about">About</a><a href="/#journey">Journey</a><a href="/#expertise">Expertise</a><a href="/#projects">Projects</a><a href="/#products">Products</a><a href="/#mindset">Mindset</a><a href="/#lab">AI Lab</a><a href="/#contact">Contact</a>
+      <a href="/recruiter/">Recruiter view</a>
+    </nav>
+    <div class="footer-links">
+      <a href="https://github.com/maharshibandari" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/maharshi-bandari/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://wellfound.com/srimahrshi-bandari" target="_blank" rel="noopener">Wellfound</a>
+      <a href="mailto:maharshibandari979@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <p>Always learning. Always exploring. Always building.</p>
+    <p class="mono">© <span id="year">2026</span> Srimaharshi Bandari</p>
+  </div>
+</footer>
+<div class="palette" id="palette" hidden>
+  <div class="palette-panel" role="dialog" aria-modal="true" aria-label="Command palette">
+    <input id="paletteInput" type="text" placeholder="Jump to a section, open a project, switch theme…" autocomplete="off" spellcheck="false">
+    <ul id="paletteList" class="palette-list" role="listbox" aria-label="Results"></ul>
+    <p class="palette-hint mono">↑ ↓ to move · ↵ to open · esc to close</p>
+  </div>
+</div>
+<script src="/assets/app.js" defer></script></body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG knowledge base for EV and hardware infrastructure · Maharshi Bandari</title>
+<meta name="description" content="Question answering over 25 public EV charging hardware documents, with a citation for every sentence and an explicit refusal when the documents do not cover the question.">
+<meta name="author" content="Srimaharshi Bandari">
+<meta name="theme-color" content="#05060a">
+<meta name="site-base" content="">
+<link rel="canonical" href="https://maharshibandari.github.io/work/rag-knowledge-base/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srimaharshi Bandari">
+<meta property="og:title" content="RAG knowledge base for EV and hardware infrastructure · Maharshi Bandari">
+<meta property="og:description" content="Question answering over 25 public EV charging hardware documents, with a citation for every sentence and an explicit refusal when the documents do not cover the question.">
+<meta property="og:url" content="https://maharshibandari.github.io/work/rag-knowledge-base/">
+<meta property="og:image" content="https://maharshibandari.github.io/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RAG knowledge base for EV and hardware infrastructure · Maharshi Bandari">
+<meta name="twitter:description" content="Question answering over 25 public EV charging hardware documents, with a citation for every sentence and an explicit refusal when the documents do not cover the question.">
+<meta name="twitter:image" content="https://maharshibandari.github.io/assets/og.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305060a'/%3E%3Cpath d='M9 22V10h4.2l3.1 6.2 3.1-6.2H24v12h-3.4v-6.6L17.5 22h-1.6l-3.1-6.6V22z' fill='%2335e6ff'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"RAG knowledge base for EV and hardware infrastructure","description":"Question answering over 25 public EV charging hardware documents, with a citation for every sentence and an explicit refusal when the documents do not cover the question.","url":"https://maharshibandari.github.io/work/rag-knowledge-base/","creator":{"@type":"Person","name":"Srimaharshi Bandari"},"codeRepository":"https://github.com/maharshibandari/rag-ev-hardware-knowledge-base"}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<header class="site-header" id="siteHeader">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Srimaharshi Bandari home">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <span class="brand-text">Srimaharshi Bandari</span>
+    </a>
+    <nav class="nav" aria-label="Primary"><a href="/#home" class="nav-link" data-nav="home">Home</a><a href="/#about" class="nav-link" data-nav="about">About</a><a href="/#journey" class="nav-link" data-nav="journey">Journey</a><a href="/#expertise" class="nav-link" data-nav="expertise">Expertise</a><a href="/#projects" class="nav-link" data-nav="projects">Projects</a><a href="/#products" class="nav-link" data-nav="products">Products</a><a href="/#mindset" class="nav-link" data-nav="mindset">Mindset</a><a href="/#lab" class="nav-link" data-nav="lab">AI Lab</a><a href="/#contact" class="nav-link" data-nav="contact">Contact</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn cmd-btn" id="cmdOpen" type="button" aria-label="Open command palette">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <kbd>⌘K</kbd>
+      </button>
+      <a class="btn btn-ghost header-resume" href="/recruiter/">Resume</a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="Mobile">
+      <a href="/#home">Home</a><a href="/#about">About</a><a href="/#journey">Journey</a><a href="/#expertise">Expertise</a><a href="/#projects">Projects</a><a href="/#products">Products</a><a href="/#mindset">Mindset</a><a href="/#lab">AI Lab</a><a href="/#contact">Contact</a>
+      <a href="/recruiter/">Recruiter view</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="cs">
+  <div class="shell">
+    <a class="back" href="/#projects"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>All projects</a>
+    <header class="cs-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Initiative 02</p>
+      <div class="cs-title-row">
+        <h1>RAG knowledge base for EV and hardware infrastructure</h1>
+        <span class="status status-completed"><i aria-hidden="true"></i>Completed</span>
+      </div>
+      <p class="cs-tagline">Retrieval that cites the page, or refuses the question.</p>
+      <p class="status-note">35 tests, CI, and retrieval plus refusal numbers published in the repository.</p>
+      <ul class="cs-metrics"><li><span class="mono">0.853</span><p>Recall@5</p><small>Evidence passage in the top five, 34 answerable questions</small></li><li><span class="mono">0.765</span><p>citation accuracy</p><small>Evidence among the cited passages</small></li><li><span class="mono">0.875</span><p>refusal accuracy</p><small>7 of 8 unanswerable questions refused, 0 false refusals on 34</small></li></ul>
+      <div class="cs-actions">
+        <a class="btn btn-primary" href="https://github.com/maharshibandari/rag-ev-hardware-knowledge-base" target="_blank" rel="noopener">Repository</a>
+        
+      </div>
+    </header>
+    <div class="cs-body">
+      <section class="cs-block"><h2>Problem</h2><p>Technical documentation is spread across standards bodies, national labs, papers and encyclopaedias, and the same question has different answers depending on the connector generation or the region. Keyword search returns passages with no answer; a chatbot returns confident prose with no source.</p></section>
+      <section class="cs-block"><h2>Solution</h2><p>A sparse retrieval system over 381 citable units, with the page locator carried through chunking, an extractive answer that quotes the document, and two scope checks that can turn an answer into a refusal. Both checks fail closed.</p></section>
+      <section class="cs-block"><h2>Architecture</h2><ol class="arch-list"><li><span class="mono">Ingest</span><p>pypdf page by page for papers, section split for articles, headers and references trimmed.</p></li><li><span class="mono">Chunk</span><p>Sentence-aware windows of about 170 words, never crossing a page or section boundary.</p></li><li><span class="mono">Index</span><p>One hand-written NumPy inverted index serving Okapi BM25 and sublinear TF-IDF.</p></li><li><span class="mono">Retrieve</span><p>BM25 by default, TF-IDF optional, reciprocal rank fusion behind a flag.</p></li><li><span class="mono">Guard</span><p>Confidence blend, vocabulary reach, answer-type check, citation validation.</p></li></ol></section>
+      <section class="cs-block"><h2>Technology</h2><ul class="tags large"><li>Python 3.10+</li><li>NumPy</li><li>pypdf</li><li>BM25</li><li>TF-IDF</li><li>pytest</li><li>GitHub Actions</li></ul></section>
+      <section class="cs-block"><h2>Engineering approach</h2><ul><li>Built the index by hand in NumPy rather than reaching for a search server, so the scoring is inspectable.</li><li>Kept the page locator attached to every chunk, which is what makes a precise citation possible at all.</li><li>Compared BM25 against the hybrid and made BM25 the default because it won, leaving the hybrid behind a flag.</li><li>Added two scope checks a confidence threshold cannot make: vocabulary reach and answer type.</li></ul></section>
+      <section class="cs-block"><h2>Technical challenges</h2><ul><li>Extracting clean text from PDFs: running headers, reference lists and tables that arrive as unpunctuated walls.</li><li>A confidence threshold cannot separate an out-of-scope question from a real one, because every word of it appears somewhere in the corpus.</li><li>Recall@1 of 0.441 is the honest ceiling of a sparse retriever here, which is why citations are validated rather than trusted.</li></ul></section>
+      <section class="cs-block"><h2>What I learned</h2><ul><li>Refusal quality is a feature you measure, not a fallback you hope for.</li><li>An elaborate method that loses should be reported, not shipped as the default.</li><li>A citation that cannot be traced to a page is decoration.</li></ul></section>
+      <section class="cs-block"><h2>Where it applies</h2><ul><li>Hardware and standards documentation support.</li><li>Field engineering where the answer must be quotable.</li><li>Any corpus where saying 'the documents do not cover this' is better than guessing.</li></ul></section>
+      <section class="cs-block"><h2>Future improvements</h2><ul><li>A denser retriever compared on the same evaluation set.</li><li>A larger and harder question set than 34 plus 8.</li><li>A hosted-model generator behind the same citation validation.</li></ul></section>
+    </div>
+    <nav class="cs-nav">
+      <a href="/work/predictive-maintenance/"><span class="mono">Previous</span>Hybrid ML + LLM predictive maintenance engine</a>
+      <a class="next" href="/work/llm-evaluation-harness/"><span class="mono">Next</span>Automated evaluation harness for LLMs</a>
+    </nav>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <div>
+        <p class="footer-name">Srimaharshi Bandari</p>
+        <p class="footer-brandline">The Curious Builder. Think. Experiment. Build. Improve.</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/#home">Home</a><a href="/#about">About</a><a href="/#journey">Journey</a><a href="/#expertise">Expertise</a><a href="/#projects">Projects</a><a href="/#products">Products</a><a href="/#mindset">Mindset</a><a href="/#lab">AI Lab</a><a href="/#contact">Contact</a>
+      <a href="/recruiter/">Recruiter view</a>
+    </nav>
+    <div class="footer-links">
+      <a href="https://github.com/maharshibandari" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/maharshi-bandari/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://wellfound.com/srimahrshi-bandari" target="_blank" rel="noopener">Wellfound</a>
+      <a href="mailto:maharshibandari979@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <p>Always learning. Always exploring. Always building.</p>
+    <p class="mono">© <span id="year">2026</span> Srimaharshi Bandari</p>
+  </div>
+</footer>
+<div class="palette" id="palette" hidden>
+  <div class="palette-panel" role="dialog" aria-modal="true" aria-label="Command palette">
+    <input id="paletteInput" type="text" placeholder="Jump to a section, open a project, switch theme…" autocomplete="off" spellcheck="false">
+    <ul id="paletteList" class="palette-list" role="listbox" aria-label="Results"></ul>
+    <p class="palette-hint mono">↑ ↓ to move · ↵ to open · esc to close</p>
+  </div>
+</div>
+<script src="/assets/app.js" defer></script></body>
+</html>

@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "baseUrl": "https://maharshibandari.github.io",
+    "title": "Srimaharshi Bandari · The Curious Builder",
+    "description": "Srimaharshi (Maharshi) Bandari: AI engineer, former startup CTO and entrepreneurial technologist in Hyderabad. Retrieval, evaluation and applied AI systems, built and measured.",
+    "email": "maharshibandari979@gmail.com",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/maharshi-bandari/",
+      "github": "https://github.com/maharshibandari",
+      "wellfound": "https://wellfound.com/srimahrshi-bandari"
+    },
+    "basePath": ""
+  },
+  "profile": {
+    "name": "Srimaharshi Bandari",
+    "shortName": "Maharshi Bandari",
+    "initials": "SB",
+    "brand": "The Curious Builder",
+    "tagline": "Think. Experiment. Build. Improve.",
+    "location": "Hyderabad, India",
+    "identityLine": "AI engineer, former startup CTO and entrepreneurial technologist exploring the intersection of artificial intelligence, engineering, business and human potential.",
+    "availability": {
+      "open": true,
+      "label": "Open to opportunities",
+      "detail": "AI engineering, forward deployed engineering, founding-engineer roles and entrepreneurial collaborations."
+    },
+    "portrait": {
+      "src": "/assets/portrait.png",
+      "alt": "Portrait of Srimaharshi Bandari",
+      "status": "ready",
+      "note": ""
+    }
+  },
+  "hero": {
+    "lines": [
+      "I don't just learn technology.",
+      "I build with it."
+    ],
+    "identities": [
+      "AI Engineer",
+      "Product Builder",
+      "Entrepreneurial Technologist",
+      "Forward Deployed Engineer",
+      "Creative Problem Solver"
+    ],
+    "primary": [
+      {
+        "label": "Explore my work",
+        "href": "#projects"
+      },
+      {
+        "label": "Let's connect",
+        "href": "#contact"
+      }
+    ]
+  },
+  "highlights": [
+    {
+      "value": "2",
+      "label": "startup leadership roles",
+      "detail": "Co-founder and CTO at Loopync; board member and technical lead at VibroVolt.",
+      "verified": true
+    },
+    {
+      "value": "7",
+      "label": "engineering projects",
+      "detail": "Three shipped with working code and published measurements; four at concept or research stage, labelled that way.",
+      "verified": true
+    },
+    {
+      "value": "6",
+      "label": "product concepts",
+      "detail": "Written up as concepts, not as released products.",
+      "verified": true
+    },
+    {
+      "value": "3",
+      "label": "AI systems with published numbers",
+      "detail": "Retrieval, evaluation and failure prediction, each with its metrics in its own repository.",
+      "verified": true
+    }
+  ],
+  "story": [
+    "I am a self-driven technology enthusiast, entrepreneur and builder with a background that runs from electrical and electronics engineering into computer science, artificial intelligence and product development.",
+    "My journey has been shaped by curiosity, experimentation, independent learning and a willingness to walk into domains I did not understand yet. I have funded and carried my own learning, projects, travel and experiments, mostly from my own resources.",
+    "Rather than waiting for ideal circumstances, I start with what is available, look for the opportunity inside the constraint, and keep moving. That habit is the most useful thing I own.",
+    "My experience in startups gave me an ownership-driven way of working: engineering, product thinking, business strategy, adaptability and leadership have never been separate jobs to me.",
+    "I am not here to work with technology for its own sake. I want to build products and systems that carry real value, and to understand why they work, not only that they do."
+  ],
+  "journey": [
+    {
+      "period": "2017 – 2020",
+      "title": "Diploma in Electrical and Electronics Engineering",
+      "org": "SRRS Government Polytechnic College",
+      "kind": "Education",
+      "summary": "Where my engineering thinking started: circuits, systems, power, and the habit of tracing a fault back to its cause.",
+      "bullets": [
+        "Foundations in electrical systems, power electronics and instrumentation.",
+        "First exposure to programming and to the idea that a system is something you can reason about end to end."
+      ],
+      "tags": [
+        "Electrical engineering",
+        "Systems thinking",
+        "Instrumentation"
+      ]
+    },
+    {
+      "period": "2020 – 2023",
+      "title": "B.Tech in Computer Science and Engineering",
+      "org": "Vaagdevi Engineering College",
+      "kind": "Education",
+      "summary": "The move into software: programming, data structures, databases, data science and the beginnings of machine learning.",
+      "bullets": [
+        "Coursework across programming, databases, data science and machine learning.",
+        "Python and SQL written from the fundamentals up, then applied to course projects."
+      ],
+      "tags": [
+        "Python",
+        "SQL",
+        "Data structures",
+        "Machine learning"
+      ]
+    },
+    {
+      "period": "2025",
+      "title": "Board Member and Technical Lead",
+      "org": "VibroVolt",
+      "kind": "Leadership",
+      "summary": "Technology decisions at a startup working around EVs and emerging hardware, alongside the business questions that come with them.",
+      "bullets": [
+        "Technical leadership and technology research.",
+        "Startup problem-solving across engineering and business.",
+        "Product development and cross-functional thinking.",
+        "Sustained interest in electric vehicles and emerging energy technology."
+      ],
+      "tags": [
+        "Technical leadership",
+        "EV",
+        "Product",
+        "Research"
+      ]
+    },
+    {
+      "period": "Feb – Jul 2026",
+      "title": "Co-founder and Chief Technology Officer",
+      "org": "Loopync",
+      "kind": "Founding",
+      "summary": "Owning the technical side of a company rather than a slice of it: direction, decisions and delivery under real constraints.",
+      "bullets": [
+        "Entrepreneurial leadership and technical decision-making.",
+        "Product and technology strategy.",
+        "Startup execution with limited time and resources.",
+        "Turning an idea into technical direction other people could work from."
+      ],
+      "tags": [
+        "Founding",
+        "CTO",
+        "Strategy",
+        "Execution"
+      ]
+    },
+    {
+      "period": "Jul 2026 – now",
+      "title": "Independent entrepreneur and technology builder",
+      "org": "Independent",
+      "kind": "Independent",
+      "summary": "Building and publishing AI systems on my own account, in the open, with the numbers attached.",
+      "bullets": [
+        "Applied AI engineering: retrieval, evaluation and predictive modelling.",
+        "Cloud infrastructure and independent deployment experiments.",
+        "Product research across AI, finance, safety and productivity.",
+        "Writing, documenting and measuring the work rather than describing it."
+      ],
+      "tags": [
+        "AI engineering",
+        "Independent research",
+        "Cloud",
+        "Product"
+      ]
+    },
+    {
+      "period": "Ongoing",
+      "title": "Houdini AI",
+      "org": "Independent product",
+      "kind": "Product",
+      "summary": "A product idea taken toward a working mobile application: intelligent digital safety, privacy and communication.",
+      "bullets": [],
+      "tags": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Node.js",
+        "AI integration"
+      ]
+    }
+  ],
+  "expertise": {
+    "note": "Levels are honest, not aspirational: hands-on means I have shipped something with it, working means I have built with it and would need to look things up, exploring means I am learning it now.",
+    "categories": [
+      {
+        "name": "Programming and development",
+        "items": [
+          {
+            "name": "Python",
+            "level": "hands-on"
+          },
+          {
+            "name": "SQL",
+            "level": "hands-on"
+          },
+          {
+            "name": "JavaScript",
+            "level": "working"
+          },
+          {
+            "name": "TypeScript",
+            "level": "working"
+          },
+          {
+            "name": "HTML and CSS",
+            "level": "working"
+          },
+          {
+            "name": "Bootstrap",
+            "level": "working"
+          },
+          {
+            "name": "Data structures and algorithms",
+            "level": "working"
+          },
+          {
+            "name": "Object-oriented programming",
+            "level": "working"
+          }
+        ]
+      },
+      {
+        "name": "AI and machine learning",
+        "items": [
+          {
+            "name": "Machine learning",
+            "level": "hands-on"
+          },
+          {
+            "name": "Retrieval-augmented generation",
+            "level": "hands-on"
+          },
+          {
+            "name": "LLM evaluation",
+            "level": "hands-on"
+          },
+          {
+            "name": "Prompt engineering",
+            "level": "hands-on"
+          },
+          {
+            "name": "Generative AI",
+            "level": "working"
+          },
+          {
+            "name": "Large language models",
+            "level": "working"
+          },
+          {
+            "name": "AI agents",
+            "level": "working"
+          },
+          {
+            "name": "Multi-model architectures",
+            "level": "working"
+          },
+          {
+            "name": "AI orchestration",
+            "level": "working"
+          },
+          {
+            "name": "Deep learning",
+            "level": "working"
+          },
+          {
+            "name": "scikit-learn",
+            "level": "hands-on"
+          },
+          {
+            "name": "TensorFlow",
+            "level": "exploring"
+          },
+          {
+            "name": "PyTorch",
+            "level": "exploring"
+          },
+          {
+            "name": "Hugging Face",
+            "level": "exploring"
+          },
+          {
+            "name": "LangChain concepts",
+            "level": "exploring"
+          }
+        ]
+      },
+      {
+        "name": "Backend engineering",
+        "items": [
+          {
+            "name": "FastAPI",
+            "level": "hands-on"
+          },
+          {
+            "name": "Flask",
+            "level": "working"
+          },
+          {
+            "name": "Node.js",
+            "level": "working"
+          },
+          {
+            "name": "Express",
+            "level": "working"
+          },
+          {
+            "name": "REST APIs",
+            "level": "hands-on"
+          },
+          {
+            "name": "API integration",
+            "level": "working"
+          },
+          {
+            "name": "Database integration",
+            "level": "working"
+          },
+          {
+            "name": "System architecture",
+            "level": "working"
+          },
+          {
+            "name": "Automation workflows",
+            "level": "working"
+          }
+        ]
+      },
+      {
+        "name": "Frontend and mobile",
+        "items": [
+          {
+            "name": "React",
+            "level": "working"
+          },
+          {
+            "name": "React Native",
+            "level": "working"
+          },
+          {
+            "name": "Expo",
+            "level": "working"
+          },
+          {
+            "name": "Responsive web development",
+            "level": "working"
+          },
+          {
+            "name": "UI implementation",
+            "level": "working"
+          },
+          {
+            "name": "Frontend and backend integration",
+            "level": "working"
+          }
+        ]
+      },
+      {
+        "name": "Data and analytics",
+        "items": [
+          {
+            "name": "pandas",
+            "level": "hands-on"
+          },
+          {
+            "name": "NumPy",
+            "level": "hands-on"
+          },
+          {
+            "name": "Data preprocessing",
+            "level": "hands-on"
+          },
+          {
+            "name": "Exploratory data analysis",
+            "level": "hands-on"
+          },
+          {
+            "name": "Data visualisation",
+            "level": "working"
+          },
+          {
+            "name": "PostgreSQL",
+            "level": "working"
+          },
+          {
+            "name": "MySQL",
+            "level": "working"
+          },
+          {
+            "name": "Power BI",
+            "level": "hands-on"
+          },
+          {
+            "name": "Predictive analytics",
+            "level": "hands-on"
+          }
+        ]
+      },
+      {
+        "name": "Cloud and infrastructure",
+        "items": [
+          {
+            "name": "Oracle Cloud Infrastructure",
+            "level": "working"
+          },
+          {
+            "name": "Linux",
+            "level": "working"
+          },
+          {
+            "name": "Git and GitHub",
+            "level": "hands-on"
+          },
+          {
+            "name": "Docker",
+            "level": "working"
+          },
+          {
+            "name": "CI/CD",
+            "level": "working"
+          },
+          {
+            "name": "GitHub Actions",
+            "level": "hands-on"
+          },
+          {
+            "name": "Terraform",
+            "level": "exploring"
+          },
+          {
+            "name": "MLOps",
+            "level": "working"
+          }
+        ]
+      },
+      {
+        "name": "Product and leadership",
+        "items": [
+          {
+            "name": "Product thinking",
+            "level": "hands-on"
+          },
+          {
+            "name": "Technical strategy",
+            "level": "hands-on"
+          },
+          {
+            "name": "Entrepreneurship",
+            "level": "hands-on"
+          },
+          {
+            "name": "Technical leadership",
+            "level": "hands-on"
+          },
+          {
+            "name": "Research and development",
+            "level": "working"
+          },
+          {
+            "name": "Resource optimisation",
+            "level": "working"
+          },
+          {
+            "name": "Market research",
+            "level": "working"
+          },
+          {
+            "name": "Product feasibility",
+            "level": "working"
+          }
+        ]
+      },
+      {
+        "name": "AI-assisted engineering",
+        "items": [
+          {
+            "name": "ChatGPT",
+            "level": "hands-on"
+          },
+          {
+            "name": "Claude",
+            "level": "hands-on"
+          },
+          {
+            "name": "Gemini",
+            "level": "working"
+          },
+          {
+            "name": "VS Code",
+            "level": "hands-on"
+          },
+          {
+            "name": "AI coding assistants",
+            "level": "hands-on"
+          },
+          {
+            "name": "AI-assisted prototyping",
+            "level": "hands-on"
+          },
+          {
+            "name": "Code integration and validation",
+            "level": "working"
+          },
+          {
+            "name": "AI-assisted research",
+            "level": "working"
+          }
+        ]
+      }
+    ]
+  },
+  "education": [
+    {
+      "period": "2020 – 2023",
+      "title": "B.Tech, Computer Science and Engineering",
+      "org": "Vaagdevi Engineering College"
+    },
+    {
+      "period": "2017 – 2020",
+      "title": "Diploma, Electrical and Electronics Engineering",
+      "org": "SRRS Government Polytechnic College"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Microsoft Power BI Data Analyst",
+      "detail": "Microsoft",
+      "status": "ready"
+    },
+    {
+      "title": "Applied Data Science powered by IBM",
+      "detail": "IBM · Jul 2022",
+      "status": "ready"
+    },
+    {
+      "title": "IBM Watson Studio, project-based medical ML",
+      "detail": "IBM",
+      "status": "ready"
+    }
+  ],
+  "opportunities": {
+    "intro": "I am looking for environments where I can take ownership, solve problems that are genuinely hard, learn quickly and contribute to both the engineering and the product outcome.",
+    "areas": [
+      "AI engineering",
+      "Forward deployed engineering",
+      "Generative AI",
+      "AI product engineering",
+      "Founding engineer roles",
+      "Backend engineering",
+      "AI automation",
+      "Technical product development",
+      "Startup technology leadership",
+      "Applied AI research",
+      "Intelligent systems",
+      "Entrepreneurial collaborations"
+    ]
+  }
+}
