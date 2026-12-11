@@ -45,11 +45,11 @@ function head({ title, description, canonical, extraCss = '', bodyClass = '' }) 
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${BASE}${canonical}">
-<meta property="og:image" content="${BASE}/assets/og.svg">
+<meta property="og:image" content="${BASE}/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
-<meta name="twitter:image" content="${BASE}/assets/og.svg">
+<meta name="twitter:image" content="${BASE}/assets/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305060a'/%3E%3Cpath d='M9 22V10h4.2l3.1 6.2 3.1-6.2H24v12h-3.4v-6.6L17.5 22h-1.6l-3.1-6.6V22z' fill='%2335e6ff'/%3E%3C/svg%3E">
 <link rel="preload" href="${P}/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${P}/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
